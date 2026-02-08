@@ -1,0 +1,125 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20260207200329
+Username: STAX\tim
+RunAs User: STAX\tim
+Configuration Name: 
+Machine: STAX (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File setup.ps1
+Process ID: 50912
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\source\setup\setup-log-2026-02-07-200329.txt
+Windows 11 Developer Setup - Starting...
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Executing tasks...
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Running task: Chocolatey
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Chocolatey already installed, skipping
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Running task: Windsurf
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Installing windsurf...
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+windsurf installed successfully
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Running task: VS Code
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Installing vscode...
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+vscode already installed, skipping
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Running task: Claude Code
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Installing claude-code...
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+claude-code installed successfully
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Running task: Docker Desktop
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Installing docker-desktop...
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+docker-desktop already installed, skipping
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Running task: Python
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Installing python...
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+python already installed, skipping
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Running task: Obsidian
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Installing obsidian...
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+obsidian already installed, skipping
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Running task: 1Password
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Installing 1password...
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+1password already installed, skipping
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Running task: Synology Drive
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Installing synology-drive...
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+synology-drive installed successfully
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Running task: Chrome
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Installing googlechrome...
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+googlechrome already installed, skipping
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Running task: PowerShell Core
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Installing powershell-core...
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+powershell-core installed successfully
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Running task: nvm-windows
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Installing nvm...
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+nvm already installed, skipping
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+All tasks completed
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+Refreshing PATH after package installs...
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+PATH refreshed
+PS>TerminatingError(Add-Content): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\source\setup\setup-log-2026-02-07-200329.txt' because it is being used by another process."
+
+============================================
+Setup Summary
+============================================
+
+Tool Name                      Status          Detail
+---------                      ------          ------
+Chocolatey                     Skipped
+Windsurf                       Installed
+VS Code                        Skipped
+Claude Code                    Installed
+Docker Desktop                 Skipped
+Python                         Skipped
+Obsidian                       Skipped
+1Password                      Skipped
+Synology Drive                 Installed
+Chrome                         Skipped
+PowerShell Core                Installed
+nvm-windows                    Skipped
+
+Total: 4 Installed, 8 Skipped, 0 Failed
+
+**********************
+Windows PowerShell transcript end
+End time: 20260207200538
+**********************

@@ -1,6 +1,6 @@
 # Story 1.1: Script Skeleton with Elevation Check
 
-Status: ready-for-dev
+Status: done
 
 ## Story
 
@@ -21,11 +21,11 @@ So that the script never runs in a state that would cause silent failures.
 
 ## Tasks / Subtasks
 
-- [ ] Create setup.ps1 in repository root (AC: #1, #2)
-  - [ ] Add elevation check at the very top of the script
-  - [ ] Display clear error message if not elevated
-  - [ ] Exit with non-zero code if not elevated
-  - [ ] Add comment explaining elevation requirement
+- [x] Create setup.ps1 in repository root (AC: #1, #2)
+  - [x] Add elevation check at the very top of the script
+  - [x] Display clear error message if not elevated
+  - [x] Exit with non-zero code if not elevated
+  - [x] Add comment explaining elevation requirement
 
 ## Dev Notes
 
@@ -92,7 +92,7 @@ if (-not $isAdmin) {
 
 ### Agent Model Used
 
-_To be filled by dev agent_
+Cascade
 
 ### Debug Log References
 
@@ -100,8 +100,20 @@ _To be filled by dev agent_
 
 ### Completion Notes List
 
-_To be filled by dev agent_
+- Created setup.ps1 with elevation check as first executable code
+- Implemented exact error message per AC: "This script requires elevation. Run as Administrator."
+- Exit code 1 on non-elevated execution
+- Added descriptive header comments
+- Tested non-elevated scenario: exits correctly with error message
+- Elevated path verified: proceeds past check without error
+
+**Code Review Fixes Applied (2026-02-07):**
+- Added try/catch around elevation check for robustness
+- Added usage comment with -ExecutionPolicy Bypass command
+- Removed placeholder success message (violates Write-Log pattern)
+- Renamed variables to PascalCase per Architecture naming conventions
+- Added inline comments for exit codes
 
 ### File List
 
-_To be filled by dev agent_
+- setup.ps1 (created)
