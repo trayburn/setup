@@ -1,0 +1,65 @@
+# generated: 2026-02-07
+# project: setup
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: _bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog → in-progress: Automatically when first story is created (via create-story)
+#   - in-progress → done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Implementation complete, ready for review
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Mark epic as 'in-progress' when starting work on its first story
+# - SM typically creates next story ONLY after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then Dev runs code-review (fresh context, ideally different LLM)
+
+generated: 2026-02-07
+project: setup
+project_key: NOKEY
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+
+development_status:
+  epic-1: in-progress
+  1-1-script-skeleton-with-elevation-check: ready-for-dev
+  1-2-write-log-function-and-transcript: backlog
+  1-3-task-runner-and-status-tracking: backlog
+  1-4-chocolatey-bootstrap: backlog
+  1-5-end-of-run-summary-report: backlog
+  epic-1-retrospective: optional
+
+  epic-2: backlog
+  2-1-chocolatey-package-installs: backlog
+  2-2-nodejs-via-nvm: backlog
+  2-3-python-tooling-uv: backlog
+  2-4-superhuman-manual-install: backlog
+  epic-2-retrospective: optional
+
+  epic-3: backlog
+  3-1-git-configuration: backlog
+  3-2-powershell-profile-deployment: backlog
+  3-3-microsoft-graph-powershell-module: backlog
+  epic-3-retrospective: optional
+
+  epic-4: backlog
+  4-1-directory-structure-and-skill-file: backlog
+  epic-4-retrospective: optional
