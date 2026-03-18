@@ -1,8 +1,18 @@
-# Windows 11 Developer Setup Script
+# Developer Setup Scripts
 
-Automated setup script for configuring a fresh Windows 11 machine with a complete development environment.
+Automated setup scripts for configuring a fresh machine with a complete development environment.
 
-## Quick Start (New Box)
+## Quick Start
+
+### macOS
+
+Run this single command in **Terminal**:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/trayburn/setup/main/setup.sh | bash
+```
+
+### Windows 11
 
 Run this single command in an **elevated PowerShell** prompt:
 
@@ -10,18 +20,30 @@ Run this single command in an **elevated PowerShell** prompt:
 irm https://raw.githubusercontent.com/trayburn/setup/main/setup.ps1 | iex
 ```
 
-This downloads and executes the setup script directly from GitHub. The script will:
-- Install Chocolatey package manager
-- Install 11 development tools (Windsurf, VS Code, Docker, Python, Node.js, etc.)
+---
+
+Both scripts will:
+- Install a package manager (Homebrew on macOS, Chocolatey on Windows)
+- Install development tools (Windsurf, VS Code, Docker, Python, Node.js, etc.)
 - Configure git aliases and colors
-- Deploy PowerShell profile
-- Install Microsoft Graph PowerShell module
+- Deploy shell profile customizations
 - Create workspace directories
 - Deploy skill files
 
 ## Alternative: Clone and Run
 
-If you prefer to clone the repository first:
+### macOS
+
+```bash
+# Clone the repo
+git clone https://github.com/trayburn/setup.git ~/source/setup
+cd ~/source/setup
+
+# Run the script
+bash setup.sh
+```
+
+### Windows
 
 ```powershell
 # Clone the repo
@@ -34,39 +56,46 @@ powershell -ExecutionPolicy Bypass -File setup.ps1
 
 ## Requirements
 
+### macOS
+- **macOS** (tested on Sonoma/Ventura)
+- **Internet connection** — required for downloading packages
+- **Xcode Command Line Tools** — will be prompted to install if missing
+
+### Windows
 - **Windows 11** (default install)
 - **Administrator elevation** — the script checks and exits if not elevated
 - **Internet connection** — required for downloading packages
 
 ## What Gets Installed
 
-### Development Tools (via Chocolatey)
-- Windsurf
-- VS Code
-- Claude Code
-- Docker Desktop
-- Python
-- Obsidian
-- 1Password
-- Synology Drive
-- Chrome
-- PowerShell Core
-- nvm-windows
+### Development Tools
 
-### Additional Tools
-- Node.js LTS (via nvm)
-- uv (Python package manager)
-- Superhuman (email client)
+| Tool | macOS (Homebrew) | Windows (Chocolatey) |
+|------|------------------|----------------------|
+| Windsurf | ✓ | ✓ |
+| VS Code | ✓ | ✓ |
+| Claude Code | ✓ (npm) | ✓ |
+| Docker Desktop | ✓ | ✓ |
+| Python | ✓ | ✓ |
+| uv | ✓ | ✓ |
+| Superhuman | ✓ | ✓ |
+| Obsidian | ✓ | ✓ |
+| 1Password | ✓ | ✓ |
+| Synology Drive | ✓ | ✓ |
+| Chrome | ✓ | ✓ |
+| nvm | ✓ | ✓ (nvm-windows) |
+| Node.js LTS | ✓ (via nvm) | ✓ (via nvm) |
+| PowerShell Core | — | ✓ |
+| Microsoft Graph Module | — | ✓ |
 
 ### Configuration
 - 17 git aliases (`git s`, `git co`, `git lg`, etc.)
 - 13 git color settings
-- PowerShell profile with Chocolatey module and directory shortcuts
-- Microsoft Graph PowerShell module
+- Shell profile with directory shortcuts (`src` function)
 
 ### Workspace Setup
-- `C:\source` directory
-- `C:\source\skills` directory
+- `~/source` (macOS) or `C:\source` (Windows)
+- `~/source/skills` or `C:\source\skills`
 - `improving-pdf.md` skill file
 
 ## Idempotent & Resilient
